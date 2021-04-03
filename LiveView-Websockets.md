@@ -25,7 +25,9 @@ This will return the following JSON
 
 The `Host` is your user-specific websocket server. To consume events, connect to the following URL. You must also add the `Authorization: Bearer ...` header to your request:
 
-`https://abcd-livesync-production.cloud.remarkable.engineering/livesync/ws/json/2/auth0%7C5a68dc51cb30df3877a1d7c4/sub`
+```
+https://abcd-livesync-production.cloud.remarkable.engineering/livesync/ws/json/2/auth0%7C5a68dc51cb30df3877a1d7c4/sub
+```
 
 If you are using websocat, your command might look like this:
 
