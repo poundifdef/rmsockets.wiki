@@ -4,6 +4,8 @@ When LiveView is enabled, each new stroke of the pen sends binary lines data to 
 
 The steps here are almost identical to those in the [Notifications documentation](https://github.com/poundifdef/rmsockets/wiki/Notifications-Websockets). That guide is much more detailed. I'll skip all of that detail here and just get to the URLs and data format for the lines files.
 
+Also, it seems that LiveView will only properly connect if the document has been synced first, otherwise it gets stuck on the screen where it says "Please wait while we synchronize this document." I've found that the best way to do this is to close the document, let it sync, and then re-open and restart LiveView.
+
 ## Connecting to the websocket
 
 To get your user-specific URL for the websocket server, make the following GET request:
