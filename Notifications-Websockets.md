@@ -27,7 +27,7 @@ The `UserId` should look something like `auth0|5a68dc51cb30df3877a1d7c4`, and we
 2. Make a GET request to the following URL:
 
 ```
-https://service-manager-production-dot-remarkable-production.appspot.com/service/json/1/notifications?environment=production&group=auth0%7C5fd432bc2bfc8f006e923bee&apiVer=1
+https://service-manager-production-dot-remarkable-production.appspot.com/service/json/1/notifications?environment=production&group=auth0%5a68dc51cb30df3877a1d7c4&apiVer=1
 ```
 
 In this case, substitute the `group` query param with your own `UserId` This will return a host specific to you, which is the websocket URL for notifications! It will look like:
